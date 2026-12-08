@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep the Medielixir experience as a single mobile-first React screen with role-based sections and shared in-memory state; this keeps patient/admin updates immediate without adding persistence or dependencies.
